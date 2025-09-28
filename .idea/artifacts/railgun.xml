@@ -1,0 +1,9 @@
+<component name="ArtifactManager">
+  <artifact type="jar" build-on-make="true" name="railgun">
+    <output-path>$USER_HOME$/bukkit-server/plugins</output-path>
+    <root id="archive" name="railgun.jar">
+      <element id="module-output" name="MCRailgun" />
+      <element id="file-copy" path="$PROJECT_DIR$/plugin.yml" />
+    </root>
+  </artifact>
+</component>
